@@ -2,7 +2,7 @@
 
 ## What we built
 
-£8 a month by card through Stripe, in test mode. A new member pays and This week opens. When they cancel, This week and the weekly post close.
+£8 a month by card through Stripe, in test mode. A new member pays and This week opens. When they cancel, This week closes.
 
 ## How it works
 
