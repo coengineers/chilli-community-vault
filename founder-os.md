@@ -36,4 +36,4 @@ Rewriting the landing page every week.
 
 ## First review, dated: what I decided
 
-Friday 4 December 2026. Facts: 3 paying members; 19 people in my CRM (9 warm and fit, 5 introducers, 5 lukewarm); 5 posts on two channels, 19 replies. Decision: ask the five introducers to share one post each. Next action: message the three who run gardening groups, Monday 7 December.
+Friday 4 December 2026. Facts: 3 paying members; 19 people in my CRM (9 warm and fit, 5 introducers, 5 lukewarm); 5 posts on two channels, 19 replies on Instagram. Decision: ask the five introducers to share one post each. Next action: message the three who run gardening groups, Monday 7 December.

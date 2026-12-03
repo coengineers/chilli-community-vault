@@ -7,7 +7,7 @@ My posts page: https://chilli-examples-test.pages.dev/week-25/
 
 ## Saturday 28 November, YouTube
 
-"Chilli oil with three shop chillies, while yours grow." 45 seconds. Link: not linked yet. Reactions: 230 views, 17 likes, 3 comments.
+"Chilli oil with three shop chillies, while yours grow. What's on your windowsill right now?" 45 seconds. Link: not linked yet. Reactions: 230 views, 17 likes, 3 comments.
 
 ## Monday 30 November, Instagram
 
@@ -15,7 +15,7 @@ My posts page: https://chilli-examples-test.pages.dev/week-25/
 
 ## Tuesday 1 December, YouTube
 
-"Leaves but no flowers? Mine too. Here's what I'm doing about it." 50 seconds. Link: not linked yet. Reactions: 180 views, 12 likes, 2 comments.
+"Leaves but no flowers? Mine too. Here's what I'm doing about it. What's on your windowsill right now?" 50 seconds. Link: not linked yet. Reactions: 180 views, 12 likes, 2 comments.
 
 ## Wednesday 2 December, Instagram
 
@@ -23,6 +23,6 @@ My posts page: https://chilli-examples-test.pages.dev/week-25/
 
 ## What worked
 
-- Keep: ending every post on the windowsill question. It got 19 replies in a week.
+- Keep: ending every post on the windowsill question. It got 19 replies on Instagram and 5 comments on YouTube.
 - Change: copy each post's link the day it goes out. I missed all five.
 - Two people who replied went into my CRM as lukewarm.
