@@ -11,6 +11,9 @@ A chilli-only digital membership that helps beginners grow chillies, cook simple
 | File | What it holds |
 |---|---|
 | README.md | This page: the business and a map of the vault |
+| product.md | What I sell, who for and the problem |
+| sales.md | Who buys, how and at what price |
+| marketing.md | Where my customers are and what I say |
 | design.md | My look: mark, colours, fonts |
 | mark.svg | The picture of my mark |
 | customer-feedback.md | What three people who fit told me, by role |
