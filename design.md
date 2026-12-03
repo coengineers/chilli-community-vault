@@ -12,13 +12,11 @@ A chilli pod with its stem, orange on an ink tile with rounded corners: `mark.sv
 |---|---|---|---|
 | Paper | #FBFAF8 | Page background | |
 | White | #FFFFFF | Cards | |
-| Ink | #232421 | Text | 14.9 to 1 on paper, 15.5 on white |
+| Ink | #232421 | Text | 14.9 to 1 on paper, 15.6 on white |
 | Muted | #696961 | Captions | 5.3 to 1 on paper, 5.5 on white |
-| Orange | #F7931A | The one main button | Its text #101014: 8.2 to 1 |
+| Orange | #F7931A | The one main button | Its text #101014: 8.2 to 1. Never text: 2.2 to 1 |
 | Leaf | #3D6A2B | A small growing tag | 6.1 to 1 on paper, 6.3 on white |
 | Chilli | #B3301E | A small recipe tag | 5.9 to 1 on paper, 6.2 on white |
-
-Orange is never text: 2.2 to 1 on paper.
 
 ## Fonts
 Space Grotesk 500 and 600 for headings and the name. Inter 400, 500 and 600 for everything else. Two fonts, no third.
