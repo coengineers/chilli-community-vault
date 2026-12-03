@@ -28,8 +28,23 @@ A chilli-only digital membership that helps beginners grow chillies, cook simple
 | founding-members.md | Who I asked to pay, and their answers |
 | refinements-we-done.md | What I changed after testing, and why |
 | prd.md | The plan for my app, in eight epics |
+| what-i-learnt-epic-1.md | What I built and learnt in epic 1 |
 | what-i-learnt-epic-2.md | What I built and learnt in epic 2 |
+| what-i-learnt-epic-3.md | What I built and learnt in epic 3 |
+| what-i-learnt-epic-4.md | What I built and learnt in epic 4 |
+| testing.md | Every feature's test result |
+| what-i-learnt-epic-5.md | What I built and learnt in epic 5 |
+| staging.md | My staging address and how a change gets there |
+| what-i-learnt-epic-6.md | What I built and learnt in epic 6 |
+| hardening.md | What I checked and fixed before going live |
+| what-i-learnt-epic-7.md | What I built and learnt in epic 7 |
+| production.md | My live address and how to go back |
+| what-i-learnt-epic-8.md | What I built and learnt in epic 8 |
 | warm-list.md | Who I know who might buy, by group |
+| conversation-summary.md | Who I spoke to, what they said and what happens next |
+| social-media-strategy.md | Where I post, what, how often and my one ask |
+| posts.md | The week's posts, their links and what worked |
+| founder-os.md | How I run my business each week, and my first review |
 
 Older notes are in the folders `business/`, `customers/`, `offer/`, `product/`, `growth/`, `brand/`, `sources/` and `weekly/`.
 
@@ -37,4 +52,6 @@ Older notes are in the folders `business/`, `customers/`, `offer/`, `product/`, 
 
 - Code: https://github.com/coengineers/chilli-community-app
 - Start it: open Docker Desktop, open the app folder in Claude Code and type "start my app".
-- Epics done: 1, 2
+- Epics done: 1, 2, 3, 4, 5, 6, 7, 8
+- Staging: chilli-staging.coengineers.ai
+- Live: chilli.coengineers.ai
