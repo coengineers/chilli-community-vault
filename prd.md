@@ -62,7 +62,7 @@ Sign-in and accounts, a profile, a Home screen, private file storage and the loo
 ## Epic 7: Hardening
 
 - What it delivers: members' data kept private and slow pages fixed, before real members arrive.
-- Done test: the member-isolation test and the speed check pass, and the fixes are checked again on staging.
+- Done test: the check that members are kept apart and the speed check pass, and the fixes are checked again on staging.
 - Week: 20
 
 ## Epic 8: Production
