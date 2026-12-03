@@ -26,6 +26,7 @@ A chilli-only digital membership that helps beginners grow chillies, cook simple
 | prototype-plan.md | My prototype: its screens, three things to try and the link |
 | initial-customer-feedback.md | What people did and said about my offer, deck and prototype |
 | founding-members.md | Who I asked to pay, and their answers |
+| refinements-we-done.md | What I changed after testing, and why |
 | prd.md | The plan for my app, in eight epics |
 | what-i-learnt-epic-2.md | What I built and learnt in epic 2 |
 | warm-list.md | Who I know who might buy, by group |

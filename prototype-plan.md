@@ -6,7 +6,7 @@ A member's first week of Windowsill to Plate: the week's recipe, its video, one 
 
 ## The screens
 
-- Home: this week's recipe, video and job, each ticked off.
+- Home: this week's job first, then the recipe and video, each ticked off.
 - Recipes: simple chilli oil, made with shop chillies.
 - Videos: making simple chilli oil, three minutes.
 - Community: my weekly post, with this week's job inside, and a photo to share.
@@ -27,4 +27,4 @@ Left out on purpose: sign-in, payment, a start date and every week after the fir
 
 ## Link
 
-https://chilli-examples-test.pages.dev/week-09/
+https://chilli-examples-test.pages.dev/week-12/ (the Prototype tab)

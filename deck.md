@@ -9,8 +9,8 @@ Words: "Everyone says something different about watering, so I stopped."
 Notes: Three people who fit told me the same thing in their own words. The advice disagrees, so they give up after one plant.
 
 ## Slide 3: How it works
-Words: Cook from week one, while your plant grows. One plan for a UK windowsill.
-Notes: One plan, one voice. You cook with shop chillies from week one, while your own plant grows.
+Words: Cook from week one, while your plant grows. One plan for a UK windowsill. Your first month back if four weeks haven't helped.
+Notes: One plan, one voice. You cook with shop chillies from week one, while your own plant grows. And if four weeks haven't helped, your first month back.
 
 ## Slide 4: What you get
 Words: One recipe, one short video and one small job each week.
@@ -29,4 +29,4 @@ Words: Reserve a founding place.
 Notes: So here's my one ask. If you'd like this, reserve a founding place. Tell me and I'll save you one.
 
 ## Link
-https://chilli-examples-test.pages.dev/week-08/
+https://chilli-examples-test.pages.dev/week-12/ (the Deck tab)

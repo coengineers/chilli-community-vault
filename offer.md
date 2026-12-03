@@ -4,6 +4,8 @@
 
 Bought a chilli plant and it died? Try again, with one recipe, one short video and one small job a week.
 
+Under it: your first month back if four weeks haven't helped.
+
 ## Who it is for
 
 UK beginners who killed a chilli plant or never started. A windowsill is enough.
@@ -17,7 +19,7 @@ UK beginners who killed a chilli plant or never started. A windowsill is enough.
 
 ## Price
 
-£8 a month, the founding price, held while you stay. Up to 20 founding places. Cook, watch and do the week's job for four weeks: if it has not helped, your first month back. Stop any time. Nobody pays until it opens.
+£8 a month, the founding price, held while you stay. Up to 20 founding places. Cook, watch and do the week's job for four weeks: if it has not helped, your first month back. Stop any time. It opens in November, and nobody pays until then.
 
 ## What to do next
 
@@ -25,4 +27,4 @@ Message me to save a founding place.
 
 ## Link
 
-https://chilli-examples-test.pages.dev/week-07/
+https://chilli-examples-test.pages.dev/week-12/ (the Offer page tab)
