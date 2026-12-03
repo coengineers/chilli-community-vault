@@ -1,4 +1,5 @@
 # PRD: Chilli Community app
+My PRD walkthrough: https://chilli-examples-test.pages.dev/week-13/
 
 ## Who it is for
 
@@ -47,7 +48,7 @@ Sign-in and accounts, a profile, a Home screen, private file storage and the loo
 ## Epic 5: Test every feature
 
 - What it delivers: every journey tried end to end on my computer, and members kept apart.
-- Done test: every feature has a passing line in testing.md, and member B sees none of member A's ticks or posts.
+- Done test: every feature has a passing line in testing.md, and member B sees none of member A's ticks or private files; weekly posts are shared, as epic 3 says.
 - Week: 18
 
 ## Epic 6: Staging
