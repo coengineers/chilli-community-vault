@@ -22,6 +22,7 @@ A chilli-only digital membership that helps beginners grow chillies, cook simple
 | customer-feedback.md | What three people who fit told me, by role |
 | offer-facts.md | My offer: who, what, price, why it is strong |
 | offer.md | My offer page's words and its public link |
+| deck.md | My offer deck: each slide, its notes and the link |
 | founding-members.md | Who I asked to pay, and their answers |
 | prd.md | The plan for my app, in eight epics |
 | what-i-learnt-epic-2.md | What I built and learnt in epic 2 |
