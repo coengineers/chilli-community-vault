@@ -19,3 +19,8 @@ A monthly membership, paid by card online. Stop any time.
 - Nothing grows in October. Can I still start now?
 
 To find out: whether anyone would pay. Nobody who fits has been asked yet.
+
+## What customers said
+
+- Thursday 1 October 2026, a grower whose plant never flowered: "Watered it more. Then less. Someone said they like steam, so it went in the bathroom. Still no flowers. I've stopped looking at it."
+- Friday 2 October 2026, a beginner whose plant died on the sill: "Nothing. It's still on my kitchen windowsill, brown and crispy."

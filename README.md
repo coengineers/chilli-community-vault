@@ -12,8 +12,11 @@ A chilli-only digital membership that helps beginners grow chillies, cook simple
 |---|---|
 | README.md | This page: the business and a map of the vault |
 | product.md | What I sell, who for and the problem |
-| sales.md | Who buys, how and at what price |
+| sales.md | Who buys, how, the price and what customers said |
 | marketing.md | Where my customers are and what I say |
+| money-plan.md | How I make money, my costs and first target |
+| competitors/do-nothing.md | Doing nothing: what customers could choose instead |
+| competitors/grow-kits-and-seed-boxes.md | Grow kits and seed boxes: what customers could choose instead |
 | design.md | My look: mark, colours, fonts |
 | mark.svg | The picture of my mark |
 | customer-feedback.md | What three people who fit told me, by role |
