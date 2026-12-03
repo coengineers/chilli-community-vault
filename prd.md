@@ -17,6 +17,8 @@ Founding members of Windowsill to Plate: UK beginners who killed a chilli plant 
 
 Not in version 1: seeds or boxes by post, live sessions, chat, emails.
 
+By hand: I write the recipe and the job, film the video, add each new week, and send invitations and refunds.
+
 ## What the base app already does
 
 Sign-in and accounts, a profile, a Home screen, private file storage and the look settings. Nothing here is rebuilt.
@@ -41,7 +43,7 @@ Sign-in and accounts, a profile, a Home screen, private file storage and the loo
 
 ## Epic 4: Payments and access
 
-- What it delivers: £8 a month by card through Stripe, in test mode first. Paying lets a member in; cancelling takes access away.
+- What it delivers: £8 a month by card, with test cards first. Paying lets a member in; cancelling takes access away.
 - Done test: a test card payment gives a new member This week, and cancelling takes it away.
 - Week: 17
 

@@ -23,10 +23,10 @@ A founding place at £8 a month, held while they stay, and the first invitation 
 
 ## Next steps
 
-The three yeses confirm by Wednesday 28 October. I ask the two who said not yet again when the app is live, and I do not chase the no.
+The three yeses confirm by Wednesday 28 October. I ask the two who said not yet again later, one when the app is live and one in January. I do not chase the no.
 
 ## What I learnt
 
-"What if I kill it?" came before two of the yeses. The first-month promise does the work.
+"What if I kill it?" came before two of the yeses. The first-month promise does the work. The one no would rather buy chillies than grow them: about growing, not the price.
 
 Names and answers by person are in my own spreadsheet, not here.

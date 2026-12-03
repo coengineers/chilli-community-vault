@@ -6,7 +6,7 @@ Notes: Thanks for having a look. This is Windowsill to Plate: a founding members
 
 ## Slide 2: The problem
 Words: "Everyone says something different about watering, so I stopped."
-Notes: Three people who fit told me the same thing in their own words. The advice disagrees, so they give up after one plant.
+Notes: Two of the three people I spoke to said this, in their own words. The advice disagrees, so they give up after one plant.
 
 ## Slide 3: How it works
 Words: Cook from week one, while your plant grows. One plan for a UK windowsill. Your first month back if four weeks haven't helped.
@@ -14,7 +14,7 @@ Notes: One plan, one voice. You cook with shop chillies from week one, while you
 
 ## Slide 4: What you get
 Words: One recipe, one short video and one small job each week.
-Notes: Each week you get one recipe, a short video of it and one small job for your plant. No south-facing window needed.
+Notes: Each week you get one recipe, a short video of it and one small job for your plant.
 
 ## Slide 5: Why it works
 Words: Chillies you grew, cooked in your own kitchen. One plan. Cooking from week one. One small job a week.
