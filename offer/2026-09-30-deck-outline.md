@@ -44,7 +44,7 @@ Notes: So here is my one ask. If this sounds like something you would want, rese
 | The customer picture on slide 2 (bought a plant, watched it die, "not a plant person") | Testing | `customers/2026-09-30-customer-and-problem.md`; Priya's view, shown on the slide as her. Nobody who fits has said it. |
 | Seeds that never come up; flowers that drop; trying again with nothing to show | Testing | `offer-facts.md`, "Their problem, in their words" (desk research, nobody contacted) |
 | One recipe, one short video and one small job a week | Testing | `offer-facts.md`; `business/DECISIONS.md` |
-| Show your windowsill; two starter pages; jobs written for an ordinary windowsill, no south-facing window needed | Testing | `offer-facts.md`; `offer/2026-09-30-one-pager.md` (the question came from Aisha K., shown without her name) |
+| Show your windowsill; two starter pages; jobs written for an ordinary windowsill, no south-facing window needed | Testing | `offer-facts.md`; `offer/2026-09-30-one-pager.md` (the question came from an introducer who runs a gardening group, shown without a name) |
 | £8 a month, held for as long as the member stays | Decided | `offer-facts.md`; Priya, 24 Sep 2026: "£8 good." |
 | Up to 20 founding places | Decided | `offer-facts.md`; `business/DECISIONS.md`, 20 Sep 2026 |
 | Nobody pays until week one opens; Priya tells members the date first | Testing | `offer-facts.md` (an earlier version) |
