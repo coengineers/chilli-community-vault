@@ -2,7 +2,7 @@
 
 Private. First names, groups and messages only. No phone numbers or profile links.
 
-Nothing here has been sent. Priya sends every message herself, from her own phone, at 10am on the day shown. Windowsill to Plate is the offer (`offer/OFFER.md`, version 6), and its pilot opened on Monday 19 October 2026. The people come from the warm list of 21 October 2026 (`growth/2026-09-30-warm-list.md`).
+Nothing here has been sent. Priya sends every message herself, from her own phone, at 10am on the day shown. Windowsill to Plate is the offer (`offer-facts.md`, version 6), and its pilot opened on Monday 19 October 2026. The people come from the warm list of 21 October 2026 (`warm-list.md`).
 
 ## How it works
 

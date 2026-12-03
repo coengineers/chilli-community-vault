@@ -33,4 +33,4 @@ Not on a task list. Listed in the chat, all mine:
 
 ## Records
 - The decision: `offer/2026-10-01-decision.md`
-- The offer, with a dated "What changed": `offer/OFFER.md`
+- The offer, with a dated "What changed": `offer-facts.md`

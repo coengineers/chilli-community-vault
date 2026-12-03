@@ -2,14 +2,14 @@
 
 Week 21, Open the pilot. Written 30 September 2026. Private: names only. Email addresses and phone numbers stay out of this second brain.
 
-Built from `offer/OFFER.md` (version 6), `product/PRD.md`, `product/2026-10-01-launch-record.md`, `product/2026-10-01-weak-spots.md` and `growth/2026-09-30-warm-list.md`.
+Built from `offer-facts.md` (version 6), `prd.md`, `product/2026-10-01-launch-record.md`, `product/2026-10-01-weak-spots.md` and `warm-list.md`.
 
 - **Pilot status:** Not open yet. Nobody has been invited and nobody has paid.
 - **The pilot page (private, in Priya's Claude account):** https://claude.ai/artifact/QgcJksLESbm8oKr194iABP
 
 ## Size and dates
 
-- **Size:** invite six people first. Up to 20 founding places stay open, and 10 to 20 founding members is the aim. Source: Priya, 30 September 2026; `offer/OFFER.md`, Limits and deadlines.
+- **Size:** invite six people first. Up to 20 founding places stay open, and 10 to 20 founding members is the aim. Source: Priya, 30 September 2026; `offer-facts.md`, Limits and deadlines.
 - **Length:** six weeks. Membership carries on monthly for anyone who wants to stay. Source: Priya, 30 September 2026.
 - **Starts:** Monday 19 October 2026, the day the doors open and week one opens.
 - **Ends:** Sunday 29 November 2026.
@@ -35,7 +35,7 @@ Built from `offer/OFFER.md` (version 6), `product/PRD.md`, `product/2026-10-01-l
 | Members who did the recipe, the video and the job | The ticks the app saves each week | At least half of members complete all three | Not yet measured |
 | Members who post on the weekly post | Posts in the app | At least a third of members post in a week | Not yet measured |
 
-The first two targets are Priya's, 30 September 2026. The third target, at least a third, was Priya's choice on 30 September 2026 after Claude suggested it. Two further measures in `product/PRD.md` are kept for later: still a member after four weeks, and weeks that opened on time.
+The first two targets are Priya's, 30 September 2026. The third target, at least a third, was Priya's choice on 30 September 2026 after Claude suggested it. Two further measures in `prd.md` are kept for later: still a member after four weeks, and weeks that opened on time.
 
 A measure is a number Gumroad or the app recorded, or Priya gave. Nothing is estimated.
 

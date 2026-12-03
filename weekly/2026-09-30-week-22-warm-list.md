@@ -39,5 +39,5 @@ Not in the task list. Listed in the chat, all mine:
 - My own windowsill photo goes on the page when I attach it.
 
 ## Records
-- The warm list: `growth/2026-09-30-warm-list.md`
+- The warm list: `warm-list.md`
 - This summary: `weekly/2026-09-30-week-22-warm-list.md`

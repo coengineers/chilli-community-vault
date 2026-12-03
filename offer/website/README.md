@@ -2,7 +2,7 @@
 
 `index.html` is the page live at https://chilli.coengineers.ai. It is one file with its styles and picture inside.
 
-It matches `offer/OFFER.md` (version 6) and `product/PRD.md` (version 1, Agreed by Priya, 1 October 2026): Priya is the founder, there is no rescue card or starter list, and Past weeks waits.
+It matches `offer-facts.md` (version 6) and `prd.md` (version 1, Agreed by Priya, 1 October 2026): Priya is the founder, there is no rescue card or starter list, and Past weeks waits.
 
 ## Put a change live
 
