@@ -1,13 +1,13 @@
 # Offer deck outline, 30 September 2026
 
-The deck for Windowsill to Plate, built from `offer/OFFER.md` (an earlier version, before the Week 12 change) and `offer/2026-09-30-one-pager.md`. It lives in Priya's Claude account and is private until Priya shares it.
+The deck for Windowsill to Plate, built from `offer-facts.md` (an earlier version, before the Week 12 change) and `offer/2026-09-30-one-pager.md`. It lives in Priya's Claude account and is private until Priya shares it.
 
 - Deck: https://claude.ai/artifact/5zCvSsuwE93zMMqZSbQS6j
 - Who hears it: Dan P. and Lucy P., friends, on a video call with the screen shared. Decided. Priya, 30 Sep 2026.
 - The one ask: reserve a founding place: tell Priya you would like one and she saves you a place. Decided. Priya, 30 Sep 2026: "confirmed as written".
 - Run time: 2 minutes 20 seconds at the one rehearsal, by Priya's own phone clock, before slide 5 was cut down to one statement. Not timed again.
 - Photo: a stand-in windowsill picture, labelled "Illustrative" on the slide. No real photo of Priya's plants is in the deck yet. Priya chose to keep it.
-- Look: the Chilli look from `brand/DESIGN.md`, with the Chilli logo.
+- Look: the Chilli look from `design.md`, with the Chilli logo.
 
 ## Slides, with the words and the notes
 
@@ -42,15 +42,15 @@ Notes: So here is my one ask. If this sounds like something you would want, rese
 | Claim | Label | Source |
 |---|---|---|
 | The customer picture on slide 2 (bought a plant, watched it die, "not a plant person") | Testing | `customers/2026-09-30-customer-and-problem.md`; Priya's view, shown on the slide as her. Nobody who fits has said it. |
-| Seeds that never come up; flowers that drop; trying again with nothing to show | Testing | `offer/OFFER.md`, "Their problem, in their words" (desk research, nobody contacted) |
-| One recipe, one short video and one small job a week | Testing | `offer/OFFER.md`; `business/DECISIONS.md` |
-| Show your windowsill; two starter pages; jobs written for an ordinary windowsill, no south-facing window needed | Testing | `offer/OFFER.md`; `offer/2026-09-30-one-pager.md` (the question came from Aisha K., shown without her name) |
-| £8 a month, held for as long as the member stays | Decided | `offer/OFFER.md`; Priya, 24 Sep 2026: "£8 good." |
-| Up to 20 founding places | Decided | `offer/OFFER.md`; `business/DECISIONS.md`, 20 Sep 2026 |
-| Nobody pays until week one opens; Priya tells members the date first | Testing | `offer/OFFER.md` (an earlier version) |
+| Seeds that never come up; flowers that drop; trying again with nothing to show | Testing | `offer-facts.md`, "Their problem, in their words" (desk research, nobody contacted) |
+| One recipe, one short video and one small job a week | Testing | `offer-facts.md`; `business/DECISIONS.md` |
+| Show your windowsill; two starter pages; jobs written for an ordinary windowsill, no south-facing window needed | Testing | `offer-facts.md`; `offer/2026-09-30-one-pager.md` (the question came from Aisha K., shown without her name) |
+| £8 a month, held for as long as the member stays | Decided | `offer-facts.md`; Priya, 24 Sep 2026: "£8 good." |
+| Up to 20 founding places | Decided | `offer-facts.md`; `business/DECISIONS.md`, 20 Sep 2026 |
+| Nobody pays until week one opens; Priya tells members the date first | Testing | `offer-facts.md` (an earlier version) |
 | The first-month promise | Decided | Priya, 30 Sep 2026 (Week 7). Slide 4 words it in the first person; the meaning is the same. |
-| The start date | Unknown | `offer/OFFER.md`; to be answered when week one is set |
-| Whether beginners will pay monthly | Unknown | `offer/OFFER.md`; answered by real asks |
+| The start date | Unknown | `offer-facts.md`; to be answered when week one is set |
+| Whether beginners will pay monthly | Unknown | `offer-facts.md`; answered by real asks |
 | Results from members | Unknown | Nobody has joined yet |
 
 ## Left out on purpose

@@ -18,7 +18,7 @@ Started on 23 September 2026, from the Business Summary of the same day.
 - Chilli gets its own design system in week 4, as a variant of the CoEngineers one. (23 Sep. Decisions note, in business; Priya's answers, in sources) Replaced on 23 Sep, see below.
 - The landing page is a Claude artifact until the Ship course. (23 Sep. Decisions note, in business; Priya's answers, in sources)
 - Payments go through Gumroad at first. (23 Sep. Decisions note, in business; Priya's answers, in sources)
-- Chilli uses the CoEngineers design system exactly, with its own wordmark (Priya, 23 Sep). Every CoEngineers value stays as it is; Chilli adds its own pod mark and two small extra colours for details. (23 Sep. Priya, in the Week 4 lab; brand/DESIGN.md)
+- Chilli uses the CoEngineers design system exactly, with its own wordmark (Priya, 23 Sep). Every CoEngineers value stays as it is; Chilli adds its own pod mark and two small extra colours for details. (23 Sep. Priya, in the Week 4 lab; design.md)
 
 ## Being tested (still open)
 
@@ -51,8 +51,8 @@ Started on 23 September 2026, from the Business Summary of the same day.
 - 23 Sep 2026: "How the first members will be found" moved from Unknown to Being tested, as real outreach to Priya's own network. Why: Priya chose real asks and messages to her own network over a practice run. Who to ask is still open. Source: Priya's answers, sources.
 - 23 Sep 2026: "The price and the founding-member terms" stays Unknown. New: how members pay is decided (Gumroad). Source: decisions note, business.
 - 23 Sep 2026: nothing moved because of the three photos or the voice memo. They are illustrative stand-ins, so they are never evidence.
-- 23 Sep 2026: "Chilli gets its own design system in week 4, as a variant" replaced by "Chilli uses the CoEngineers design system exactly, with its own wordmark". Why: Priya said "chilli community should be similar brand kit to coengineers as that's what we've built against so far", then "Coengineers exactly as we've already done the case study and base videos", and "Maybe with a few extra bits but needs to be similar or it will bork all our old assets". The first draft (red and green, Bricolage Grotesque) stays in the history only. Source: brand/DESIGN.md.
-- 24 Sep 2026: "The price and the founding-member terms" moved to Decided: founding monthly, £8 a month, held while the member stays. Why: Priya said "£8 good." Source: offer/OFFER.md.
+- 23 Sep 2026: "Chilli gets its own design system in week 4, as a variant" replaced by "Chilli uses the CoEngineers design system exactly, with its own wordmark". Why: Priya said "chilli community should be similar brand kit to coengineers as that's what we've built against so far", then "Coengineers exactly as we've already done the case study and base videos", and "Maybe with a few extra bits but needs to be similar or it will bork all our old assets". The first draft (red and green, Bricolage Grotesque) stays in the history only. Source: design.md.
+- 24 Sep 2026: "The price and the founding-member terms" moved to Decided: founding monthly, £8 a month, held while the member stays. Why: Priya said "£8 good." Source: offer-facts.md.
 - 24 Sep 2026: Priya confirmed the drafted answers from the week 2 to week 26 runs ("All others good"). Source: Priya, 24 Sep.
 - 24 Sep 2026: added as Decided, "Chilli's videos go on a Chilli playlist on the CoEngineers YouTube channel, not a separate Chilli channel". Why: Priya said "Chilli YT will be a coengineers playlist." Source: growth/content/CONTENT-SYSTEM.md.
 - 30 Sep 2026: "The member app has four areas: Home, Recipes, Videos and Community" stays Decided. Second source added: Priya's notes for the week, which mention her paper sketch ("I am not changing them"). No label moved. Source: Priya's notes, 30 Sep; Priya, in the Week 3 lab.

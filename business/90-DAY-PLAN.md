@@ -12,7 +12,7 @@
 ### Why this, why now
 
 - The first pilot is paid, for 10 to 20 founding members, digital only (Decided, `business/DECISIONS.md`); 10 is the smallest pilot you have set.
-- The offer, the price, the payment product, the member app, the ask scripts, the warm list and the outreach sequence all exist, and nobody has been asked (`offer/OFFER.md`). Paying members are the first real proof, and the one thing none of the work so far can give.
+- The offer, the price, the payment product, the member app, the ask scripts, the warm list and the outreach sequence all exist, and nobody has been asked (`offer-facts.md`). Paying members are the first real proof, and the one thing none of the work so far can give.
 
 ### Other goals weighed
 

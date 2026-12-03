@@ -1,9 +1,29 @@
-# Chilli Community: second brain
+# Chilli Community
 
-Chilli Community is the worked example in the CoEngineers programme: a chilli-only membership for UK beginners called Windowsill to Plate. This is its second brain, the place where everything it knows is kept. Its real-world results (conversations, tests, asks and the pilot) are simulated for the course.
+The key facts about my business. Claude reads this vault at the start of every session.
 
-Each week's work was saved by one change. Read the pages in `weekly/` in order, from Week 0 to Week 26 (there is no Week 1).
+## One line
 
-Folders: `weekly` (one page per week), `business`, `customers`, `offer`, `product`, `growth`, `brand`, `sources` (where each line came from) and `simulated` (the made-up results, one file per week).
+A chilli-only digital membership that helps beginners grow chillies, cook simple recipes and share what they make.
 
-Chilli's app: https://app.chilli.coengineers.ai (use the demo login on the page).
+## What is in this vault
+
+| File | What it holds |
+|---|---|
+| README.md | This page: the business and a map of the vault |
+| design.md | My look: mark, colours, fonts |
+| mark.svg | The picture of my mark |
+| customer-feedback.md | What three people who fit told me, by role |
+| offer-facts.md | My offer: who, what, price, why it is strong |
+| founding-members.md | Who I asked to pay, and their answers |
+| prd.md | The plan for my app, in eight epics |
+| what-i-learnt-epic-2.md | What I built and learnt in epic 2 |
+| warm-list.md | Who I know who might buy, by group |
+
+Older notes are in the folders `business/`, `customers/`, `offer/`, `product/`, `growth/`, `brand/`, `sources/` and `weekly/`.
+
+## My app
+
+- Code: https://github.com/coengineers/chilli-community-app
+- Start it: open Docker Desktop, open the app folder in Claude Code and type "start my app".
+- Epics done: 1, 2
