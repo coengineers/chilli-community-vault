@@ -30,7 +30,7 @@ One clear thing to do each week, and something to cook early, so it feels worth 
 
 ## Price and terms
 
-£8 a month, the founding price, held while you stay. Up to 20 founding places. Cook the recipe, watch the video and do the week's job for four weeks. If it has not helped, your first month back in full. Nobody pays until it opens.
+£8 a month, the founding price, held while you stay. Up to 20 founding places. Cook the recipe, watch the video and do the week's job for four weeks. If it has not helped, your first month back in full. Stop any time. Nobody pays until it opens.
 
 Why £8: under the cheapest grow kit I found (£13.35) and under half a £17.99 monthly seed box. Prices seen on 23 September 2026.
 

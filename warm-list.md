@@ -27,5 +27,3 @@ UK beginners who killed a chilli plant or never started, and people who run a gr
 Five of the 17 run groups. One message to each could reach more people than the rest of the list together.
 
 Names and details live on each contact in the CRM.
-
-Saved on Wednesday 18 November 2026.
