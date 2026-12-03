@@ -5,7 +5,7 @@ My design system page: https://chilli-examples-test.pages.dev/week-04/
 Beginners who killed a chilli plant, or never started. It should feel warm, homegrown and calm: a club, not a shop. Friendly, never childish.
 
 ## Mark
-A chilli pod with its stem, orange on an ink tile with rounded corners: `mark.svg`. Smallest size 24px. The name is set in Space Grotesk 600: "Chilli" in orange, "Community" in ink. Never stretch it, recolour it or set the name in another font.
+A chilli pod with its stem, orange on an ink tile with rounded corners: `mark.svg`. Smallest size 24 pixels. The name is set in Space Grotesk 600: "Chilli" in orange, "Community" in ink. Never stretch it, recolour it or set the name in another font.
 
 ## Colours
 | Name | Colour code | Job | Contrast |
@@ -22,9 +22,9 @@ A chilli pod with its stem, orange on an ink tile with rounded corners: `mark.sv
 Space Grotesk 500 and 600 for headings and the name. Inter 400, 500 and 600 for everything else. Two fonts, no third.
 
 ## Buttons and cards
-- Main button: orange, ink text, 9px corners, at least 44px tall. One per screen.
+- Main button: orange, ink text, 9-pixel corners, at least 44 pixels tall. One per screen.
 - Quiet button: no fill, ink text, a thin border.
-- Card: white, 18px corners, 24px inside.
+- Card: white, 18-pixel corners, 24 pixels inside.
 
 ## Words we use
 - Plain, warm British English, the way you'd say it at the windowsill.
