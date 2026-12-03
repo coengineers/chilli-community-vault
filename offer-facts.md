@@ -1,4 +1,5 @@
 # Offer facts: Windowsill to Plate
+My offer page: https://chilli-examples-test.pages.dev/week-06/
 
 ## Who it is for
 
@@ -36,5 +37,3 @@ Why £8: under the cheapest grow kit I found (£13.35) and under half a £17.99 
 ## In 30 seconds
 
 Windowsill to Plate is £8 a month for UK beginners: one recipe, one short video and one small job for your plant each week, and your first month back if it hasn't helped.
-
-Page: https://chilli-examples-test.pages.dev/week-06/

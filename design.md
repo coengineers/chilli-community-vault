@@ -1,4 +1,5 @@
 # Design system: Chilli Community
+My design system page: https://chilli-examples-test.pages.dev/week-04/
 
 ## Who it is for and how it should feel
 
@@ -45,5 +46,3 @@ Space Grotesk 500 and 600 for headings and the name. Inter 400, 500 and 600 for 
 | Real phone photos from real homes | Stock photos, cartoon chillies, flames |
 | Orange for the one main button | Orange as text, or a wash of it |
 | Leaf and chilli for small tags | Leaf and chilli as big blocks side by side |
-
-Page: https://chilli-examples-test.pages.dev/week-04/
