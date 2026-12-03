@@ -2,7 +2,7 @@
 
 ## What we built
 
-A private copy of my app online at chilli-staging.coengineers.ai, with its own members and data, and every journey tried there.
+A private copy of my app online at chilli-community-app-staging.chilli-community.workers.dev, with its own members and data, and every journey tried there.
 
 ## How it works
 

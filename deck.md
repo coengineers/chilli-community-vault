@@ -6,7 +6,7 @@ Notes: Thanks for having a look. This is Windowsill to Plate: a founding members
 
 ## Slide 2: The problem
 Words: "Everyone says something different about watering, so I stopped."
-Notes: Two of the three people I spoke to said this, in their own words. The advice disagrees, so they give up after one plant.
+Notes: Two of the three said the advice disagrees, so they give up after one plant.
 
 ## Slide 3: How it works
 Words: Cook from week one, while your plant grows. One plan for a UK windowsill. Your first month back if four weeks haven't helped.
