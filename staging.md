@@ -2,7 +2,7 @@
 
 ## The staging address
 
-chilli-staging.coengineers.ai. Private: for my tests, not for members.
+chilli-community-app-staging.chilli-community.workers.dev. Private: for my tests, not for members.
 
 ## What runs where
 

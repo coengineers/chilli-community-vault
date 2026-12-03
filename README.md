@@ -53,5 +53,5 @@ Older notes are in the folders `business/`, `customers/`, `offer/`, `product/`, 
 - Code: https://github.com/coengineers/chilli-community-app
 - Start it: open Docker Desktop, open the app folder in Claude Code and type "start my app".
 - Epics done: 1, 2, 3, 4, 5, 6, 7, 8
-- Staging: chilli-staging.coengineers.ai
+- Staging: chilli-community-app-staging.chilli-community.workers.dev
 - Live: chilli.coengineers.ai
