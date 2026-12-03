@@ -2,11 +2,11 @@
 
 ## The ask
 
-"Hi, you told me you tried chillies on your windowsill. I'm starting Windowsill to Plate. Every week you get one simple chilli recipe, a short video and one small job for your plant. It's £8 a month for up to 20 founding members, and your first month back if four weeks haven't helped. Nobody pays until it opens. Can I count you in?"
+"Hi, you told me you tried chillies on your windowsill. I'm starting Windowsill to Plate: one chilli recipe, one short video and one small job for your plant, every week. It's £8 a month, held while you stay, and your first month back if four weeks haven't helped. You pay nothing until it opens in November. Can I count you in? If you're in, I'll send you the link the day it opens."
 
 ## Who I asked
 
-Eight people who liked it, on Tuesday 20 October 2026: the three I spoke to in Week 5, and five more who liked the offer or the prototype.
+Eight people who liked it, on Tuesday 20 October 2026: the three I spoke to in Week 5, the grow-kit owner who tried it in Week 10, and four more who liked the offer page.
 
 ## Answers
 
