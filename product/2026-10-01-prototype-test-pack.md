@@ -4,7 +4,7 @@ The prototype is a clickable member app for Windowsill to Plate. It is for learn
 
 - **What it tests:** can a first-time member find this week's job and mark it done without help?
 - **Link:** https://claude.ai/artifact/B8E3PsRRHz5jxvpVeD7b8F
-- **Link status:** private to Priya's Claude account. Testers cannot open it until Priya publishes it with a public link (Publish, let anyone with the link view it, copy the link). Publishing is Priya's step.
+- **Link status:** private to Priya's Claude account. Testers cannot open it until Priya shares it by link (Share, set General access to Anyone with the link, copy the link). Sharing is Priya's step.
 
 ## What the prototype shows
 
@@ -21,7 +21,7 @@ Four areas: Home, Recipes, Videos, Community. Home holds the weekly path: three 
 
 Do this before Nadia tests it on Thu 1 Oct.
 
-1. Publish the prototype with a public link and open that link in a private window on your own phone, in the browser you would give a tester.
+1. Share the prototype with anyone who has the link and open that link in a private window on your own phone, in the browser you would give a tester.
 2. Do tester task 1 yourself and time it. If it takes more than a few seconds, or you hesitate, change the prototype before Nadia sees it.
 3. Look at Home, Recipes, Videos and Community in turn. Check nothing is cut off and the buttons are easy to hit.
 4. Try posting a photo from the phone.
